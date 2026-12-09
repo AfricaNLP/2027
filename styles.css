@@ -564,6 +564,11 @@ table.data { display: table; width: 100%; margin: 0; font-size: .92rem; }
 }
 
 /* submission line on the home page */
+.deadline {
+  background-color: #fff0b3;
+  color: #222;
+}
+
 .cta {
   max-width: 54rem;
   margin: 1.2rem 0 1.4rem;

@@ -1,7 +1,7 @@
 # AfricaNLP 2027
 
 Website for the 8th Workshop on African Natural Language Processing, accepted as a
-one-day hybrid workshop at EACL 2027 in Athens, Greece (9-14 March 2027).
+one-day hybrid workshop on 13 March 2027 at EACL 2027 in Athens, Greece.
 
 Repo: https://github.com/AfricaNLP/2027 (private during review)
 Pages URL once public: https://africanlp.github.io/2027/
@@ -17,6 +17,7 @@ commit, and GitHub Pages republishes.
 | `index.html` | Redirect to `home`, so the bare directory URL works |
 | `cfp.html` | Call for papers |
 | `dates.html` | Important dates |
+| `ethics.html` | Draft policy on ethical AI usage |
 | `speakers.html` | Redirect to the Invited speakers section of `home` |
 | `shared-task.html` | Shared task |
 | `mentorship.html` | Mentorship and participation support |

@@ -17,6 +17,7 @@ commit, and GitHub Pages republishes.
 | `index.html` | Redirect to `home`, so the bare directory URL works |
 | `cfp.html` | Call for papers |
 | `dates.html` | Important dates |
+| `schedule.html` | Workshop program |
 | `ethics.html` | Draft policy on ethical AI usage |
 | `speakers.html` | Redirect to the Invited speakers section of `home` |
 | `shared-task.html` | Shared task |
@@ -42,8 +43,9 @@ Shared files: `styles.css`, `assets/band.webp` (the header frieze),
 - **Adding a page**: copy an existing file, change the title and body, then add the
   link to the `<p class="nav">` block in every page. The nav is duplicated in each
   file on purpose, so that the site needs no build tooling.
-- **Accepted papers and schedule**: add `schedule.html`, `papers-archival.html` and
-  `papers-non-archival.html` the same way once review is complete.
+- **Workshop program**: update `schedule.html` when the program is confirmed.
+- **Accepted papers**: add `papers-archival.html` and `papers-non-archival.html`
+  once review is complete.
 
 ## Local preview
 
